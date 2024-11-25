@@ -13,6 +13,7 @@ O **Sistema de Judocas** é um projeto desenvolvido para gerenciar competições
 O repositório segue a seguinte estrutura:
 
 Sistema-de-Judocas/ 
+
 ├── src/ # Código-fonte 
 
 ├── tests/ # Testes automatizados 
