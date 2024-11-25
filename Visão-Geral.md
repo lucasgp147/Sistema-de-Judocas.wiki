@@ -14,8 +14,13 @@ O repositório segue a seguinte estrutura:
 
 Sistema-de-Judocas/ 
 ├── src/ # Código-fonte 
+
 ├── tests/ # Testes automatizados 
+
 ├── docs/ # Documentação do projeto 
+
 ├── assets/ # Recursos visuais (diagramas, imagens) 
+
 ├── .gitignore # Arquivos ignorados pelo Git 
+
 ├── README.md # Descrição principal do projeto
