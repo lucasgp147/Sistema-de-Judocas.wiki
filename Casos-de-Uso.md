@@ -8,9 +8,9 @@ O sistema é uma aplicação para gerenciar competições de judocas, com funcio
 1.1 Catálogo dos Atores
 |Ator|Descrição|            
 |----------------|-------------------------------|
-|Secretário|Usuário da máquina de vender bilhetes.
-|Professor|Usuário da máquina de vender bilhetes.
-|Aluno|Usuário da máquina de vender bilhetes.
+|Secretário|Gerenciar todo o sistema de alunos e professor (FPIJ).
+|Professor|Dar aula na academia .
+|Aluno|Treinar na academia.
 
 ![](https://github.com/lucasgp147/Sistema-de-Judocas/blob/master/docs/Diagrama%20de%20Casos%20de%20Uso.PNG)
 
