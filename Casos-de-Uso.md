@@ -1,5 +1,7 @@
 Esta página documenta os principais casos de uso do Sistema de Judocas.
 
+![](https://github.com/lucasgp147/Sistema-de-Judocas/blob/master/docs/Diagrama%20de%20Casos%20de%20Uso.PNG)
+
 ## Caso de Uso 1: Cadastro de Judocas
 - **Ator Principal:** Administrador
 - **Fluxo Principal:**
