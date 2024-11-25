@@ -1,12 +1,12 @@
 Este é o diagrama do modelo de domínio do Sistema de Judocas:
 
 ## Descrição
-- **Filiado**: Representa uma competição entre dois judocas, com resultados registrados.
-- **Aluno**: Representa um participante, com atributos como nome, idade e peso.
-- **Professor**: Representa uma competição entre dois judocas, com resultados registrados.
-- **Entidade**: Representa um participante, com atributos como nome, idade e peso.
-- **Faixa**: Representa uma competição entre dois judocas, com resultados registrados.
-- **Endereço**: Representa uma competição entre dois judocas, com resultados registrados.
+- **Filiado**: Representa um aluno ou professor.
+- **Aluno**: Representa um participante das aulas.
+- **Professor**: Representa mestre das aulas.
+- **Entidade**: Representa tanto um aluno quanto um professor que direciona ambos para seu endereço.
+- **Faixa**: Representa a graduação de um aluno e professor.
+- **Endereço**: Representa o local de residência do aluno e professor.
 
 
 ## Diagrama
