@@ -27,6 +27,6 @@ O sistema é uma aplicação para gerenciar competições de judocas, com funcio
 
 ## 2.1 Diagrama de Classes
 ![image](https://github.com/user-attachments/assets/7c92605b-5534-41f1-ba0f-630bd185f3e5)
-## 2.1 Diagrama de Domínio
+## 2.2 Diagrama de Domínio
 ![image](https://github.com/user-attachments/assets/308eaa7d-97b5-4025-8227-d68083a680d0)
 
