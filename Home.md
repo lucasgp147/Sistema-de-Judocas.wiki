@@ -1,1 +1,1 @@
-# Wiki dos Testes no Sistema-de-Judocas !
+# Testes realizados no Sistema-de-Judocas !
