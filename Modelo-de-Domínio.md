@@ -5,4 +5,4 @@ Este é o diagrama do modelo de domínio do Sistema de Judocas:
 - **Luta**: Representa uma competição entre dois judocas, com resultados registrados.
 
 ## Diagrama
-![Modelo de Domínio](../assets/diagramas/modelo-de-dominio.png)
+!![image](https://github.com/user-attachments/assets/118484fd-e5a2-4153-a554-f5812c29eece)](../assets/diagramas/modelo-de-dominio.png)
