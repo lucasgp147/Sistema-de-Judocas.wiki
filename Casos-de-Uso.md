@@ -1,4 +1,11 @@
-Esta página documenta os principais casos de uso do Sistema de Judocas.
+Esta página documenta os principais casos de uso do#  Sistema de Judocas.
+
+## 1 Requisitos
+
+1. Descrição Geral
+O sistema é uma aplicação para gerenciar competições de judocas, com funcionalidades como cadastro de judocas, registro de lutas e exibição de resultados. Ele também armazena informações financeiras relacionadas às inscrições e prêmios em dinheiro.
+
+1.1 Catálogo dos Atores
 
 ![](https://github.com/lucasgp147/Sistema-de-Judocas/blob/master/docs/Diagrama%20de%20Casos%20de%20Uso.PNG)
 
