@@ -21,4 +21,4 @@ Dados   inválidos fornecidos | Não | Cadastro falha | "Dados inválidos   forn
 
 
 
-Resultados dos Testes:
+## Resultados dos Testes: PENDETE
