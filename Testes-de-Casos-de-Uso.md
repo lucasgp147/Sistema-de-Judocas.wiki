@@ -49,7 +49,7 @@ Dados   insuficientes fornecidos | Não | Busca falha | "Informações insuficie
 
 
 
-## Resultados dos Testes: **ADCIONAR NAS TABELAS DE DECISAO DUAS COLUNAS RESULTADO OBTIDO E CONCLUSAO**
+## Resultados dos Testes: **ADCIONAR NAS TABELAS DE DECISAO DUAS COLUNAS RESULTADO OBTIDO E CONCLUSAO adicionar imagens dos resultados obtidos e das entradas em todos abaixo**
 
 
 
