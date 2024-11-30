@@ -50,3 +50,48 @@ Dados   insuficientes fornecidos | Não | Busca falha | "Informações insuficie
 
 
 ## Resultados dos Testes: PENDETE
+
+
+
+# Teste: Atualizar Aluno
+Descrição
+Este caso de uso testa a atualização de dados de um aluno já cadastrado no sistema.
+
+## Cenário do teste(Atualizar Aluno):
+
+
+
+ID do   Cenário | Descrição | Passos | Resultado Esperado
+-- | -- | -- | --
+C1 | Fluxo Principal: Atualização   bem-sucedida | Atualizar dados válidos de um   aluno existente no sistema. | Dados do aluno atualizados com   sucesso.
+C2 | Fluxo Alternativo: Dados inválidos   fornecidos | Tentar atualizar os dados de um   aluno com informações inválidas (ex.: CPF incorreto). | Mensagem de erro sobre os campos   inválidos.
+C3 | Fluxo Alternativo: Dados   obrigatórios ausentes | Tentar atualizar os dados do aluno   deixando campos obrigatórios em branco. | Mensagem de erro solicitando o   preenchimento dos campos obrigatórios.
+C4 | Fluxo Alternativo: Aluno não   encontrado no sistema | Tentar atualizar os dados de um   aluno que não existe no sistema. | Mensagem de "Aluno não   encontrado".
+
+
+
+## Tabela de decisão(Atualizar Aluno):
+
+
+Condição | Entrada Válida | Saída Esperada | Mensagem de Erro | Ação Realizada (Devo atualizar   aluno?)
+-- | -- | -- | -- | --
+Dados do   aluno são válidos | Sim | Atualização feita | - | Sim
+Dados   obrigatórios ausentes | Não | Atualização falha | "Preencher campos   obrigatórios" | Não
+Dados   inválidos fornecidos | Não | Atualização falha | "Dados inválidos   fornecidos" | Não
+Aluno não   encontrado | Não | Atualização falha | "Aluno não encontrado" | Não
+
+
+
+## Resultados dos Testes: PENDETE
+
+
+# Teste: Adicionar Professor
+
+
+## Cenário do teste(Adicionar Professor):
+
+
+## Tabela de decisão(Adicionar Professor):
+
+
+## Resultados dos Testes: PENDETE
