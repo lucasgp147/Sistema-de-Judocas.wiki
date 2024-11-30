@@ -17,9 +17,10 @@ Condição | Entrada Válida | Saída Esperada | Mensagem de Erro
 -- | -- | -- | --
 Todos os dados são válidos | Sim | Cadastro realizado | -
 Dados obrigatórios ausentes | Não | Cadastro falha | "Preencher campos obrigatórios"
-Dados inválidos fornecidos | Não | Cadastro falha | "Dados inválidos fornecidos"
 - | -| - | -
 Ação | Cadastrar aluno| Cadastro deve acontecer? ↑↑↑| -
+Dados inválidos fornecidos | Não | Cadastro falha | "Dados inválidos fornecidos"
+
 
 
 
