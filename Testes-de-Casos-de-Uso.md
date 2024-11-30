@@ -22,3 +22,31 @@ Dados   inválidos fornecidos | Não | Cadastro falha | "Dados inválidos   forn
 
 
 ## Resultados dos Testes: PENDETE
+
+# Teste: Buscar Aluno
+Descrição
+Este caso de uso testa a funcionalidade de busca de alunos já cadastrados no sistema.
+
+## Cenário do teste(Buscar Aluno):
+
+
+ID do   Cenário | Descrição | Passos | Resultado Esperado
+-- | -- | -- | --
+C1 | Fluxo Principal: Aluno encontrado | Buscar por um aluno existente no   sistema, fornecendo dados corretos (ex.: nome ou número de filiado). | Dados do aluno exibidos   corretamente.
+C2 | Fluxo Alternativo: Aluno não   encontrado | Buscar por um aluno inexistente no   sistema, fornecendo dados corretos (ex.: nome ou número de filiado). | Mensagem de "Aluno não   encontrado" exibida.
+C3 | Fluxo Alternativo: Dados   insuficientes para busca | Tentar buscar um aluno sem   fornecer informações suficientes (ex.: deixar campos de busca vazios). | Mensagem de "Informações   insuficientes para busca".
+
+
+
+## Tabela de decisão(Buscar Aluno):
+
+
+Condição | Entrada Válida | Saída Esperada | Mensagem de Erro | Ação Realizada (Devo exibir   aluno?)
+-- | -- | -- | -- | --
+Aluno   existe no sistema | Sim | Dados exibidos | - | Sim
+Aluno não   existe no sistema | Não | Busca falha | "Aluno não encontrado" | Não
+Dados   insuficientes fornecidos | Não | Busca falha | "Informações insuficientes   para busca" | Não
+
+
+
+## Resultados dos Testes: PENDETE
