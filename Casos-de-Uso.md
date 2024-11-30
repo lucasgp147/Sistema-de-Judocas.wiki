@@ -22,7 +22,7 @@ O sistema é uma aplicação para gerenciar competições de judocas, com funcio
 ![image](https://github.com/user-attachments/assets/74c02b5e-feb8-45df-a35c-29d200f1f65c)
 ### 1.3.3 CSU03 – Atualizar aluno
 ![image](https://github.com/user-attachments/assets/fc6ab4e4-fbb6-46aa-9690-37e4620cbbd4)
-### 1.3.4 CSU04 – Buscar Adicionar professor
+### 1.3.4 CSU04 – Adicionar professor
 ![image](https://github.com/user-attachments/assets/c3ef8b0d-df24-4983-bf25-4ff7793a21ce)
 
 ## 2.1 Diagrama de Classes
