@@ -2,7 +2,7 @@
 Descrição
 Este caso de uso testa o registro de um aluno no sistema, incluindo fluxos principais e alternativos.
 
-## Cenário do teste Adicionar Aluno:
+## Cenário do teste(Adicionar Aluno):
 
 
 ID do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido | Observações
@@ -11,7 +11,7 @@ C1 | Fluxo Principal: Cadastro   bem-sucedido de um aluno | Seguir o fluxo do ca
 C2 | Fluxo Alternativo: Dados inválidos   fornecidos | Inserir dados inválidos e tentar   concluir o cadastro | Mensagem de erro sobre os campos   inválidos; cadastro não concluído | [Sim/Não] | -
 C3 | Fluxo Alternativo: Dados   obrigatórios ausentes | Não preencher campos obrigatórios   e tentar cadastrar | Mensagem de erro solicitando o   preenchimento dos campos obrigatórios | [Sim/Não] | -
 
-## Tabela de decisão:
+## Tabela de decisão(Adicionar Aluno):
 
 Condição | Entrada Válida | Saída Esperada | Mensagem de Erro | Ação Realizada(Devo cadastra   aluno?)
 -- | -- | -- | -- | --
