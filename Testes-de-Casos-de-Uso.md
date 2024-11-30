@@ -21,8 +21,6 @@ Dados inválidos fornecidos | Não | Cadastro falha | "Dados inválidos fornecid
 - | -| - | -
 Ação | Cadastrar aluno| Cadastro deve acontecer? ↑↑↑| -
 
-<p><strong>Ação Realizada</strong>: Teste verificou o cadastro de um aluno no sistema, cobrindo fluxos principais e alternativos.</p><!--EndFragment-->
-</body>
-</html>
+
 
 Resultados dos Testes:
