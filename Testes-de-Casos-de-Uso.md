@@ -14,12 +14,10 @@ C3 | Fluxo Alternativo: Dados   obrigatórios ausentes | Não preencher campos o
 ## Tabela de decisão:
 
 Condição | Entrada Válida | Saída Esperada | Mensagem de Erro | Ação Realizada(Devo cadastra   aluno?)
+-- | -- | -- | -- | --
 Todos os   dados são válidos | Sim | Cadastro realizado | - | Sim
 Dados   obrigatórios ausentes | Não | Cadastro falha | "Preencher campos   obrigatórios" | Não
 Dados   inválidos fornecidos | Não | Cadastro falha | "Dados inválidos   fornecidos" | Não
-
-
-
 
 
 
