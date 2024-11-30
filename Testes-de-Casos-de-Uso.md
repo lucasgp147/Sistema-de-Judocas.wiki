@@ -21,7 +21,7 @@ Dados   inválidos fornecidos | Não | Cadastro falha | "Dados inválidos   forn
 
 
 
-## Resultados dos Testes: PENDETE
+## Resultados dos Testes: **ADCIONAR NAS TABELAS DE DECISAO DUAS COLUNAS RESULTADO OBTIDO E CONCLUSAO**
 
 # Teste: Buscar Aluno
 Descrição
@@ -49,7 +49,7 @@ Dados   insuficientes fornecidos | Não | Busca falha | "Informações insuficie
 
 
 
-## Resultados dos Testes: PENDETE
+## Resultados dos Testes: **ADCIONAR NAS TABELAS DE DECISAO DUAS COLUNAS RESULTADO OBTIDO E CONCLUSAO**
 
 
 
@@ -82,7 +82,7 @@ Aluno não   encontrado | Não | Atualização falha | "Aluno não encontrado" |
 
 
 
-## Resultados dos Testes: PENDETE
+## Resultados dos Testes: **ADCIONAR NAS TABELAS DE DECISAO DUAS COLUNAS RESULTADO OBTIDO E CONCLUSAO**
 
 
 # Teste: Adicionar Professor
@@ -112,4 +112,4 @@ C3 | Fluxo Alternativo: Dados   obrigatórios ausentes | Deixar campos obrigató
 C4 | Fluxo Alternativo: Professor já   cadastrado | Tentar cadastrar um professor já   existente no sistema. | Mensagem de "Professor já   cadastrado".
 
 
-## Resultados dos Testes: PENDETE
+## Resultados dos Testes: **ADCIONAR NAS TABELAS DE DECISAO DUAS COLUNAS RESULTADO OBTIDO E CONCLUSAO**
