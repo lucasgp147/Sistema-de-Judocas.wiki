@@ -103,7 +103,7 @@ C4 | Fluxo   Alternativo: Professor já cadastrado | Tentar   cadastrar um profe
 ## Tabela de decisão(Adicionar Professor):
 
 
-ID do   Cenário | Descrição | Passos | Resultado Esperado
+ID do   Cenário | Descrição | Passos | Ação Realizada (Devo Adicionar Professor?)
 -- | -- | -- | --
 C1 | Fluxo Principal: Cadastro   bem-sucedido de um professor | Inserir dados válidos no   formulário de cadastro e concluir a operação. | Professor cadastrado com sucesso;   número de filiado gerado.
 C2 | Fluxo Alternativo: Dados inválidos   fornecidos | Inserir dados inválidos (ex.: CPF   incorreto) e tentar concluir o cadastro. | Mensagem de erro sobre os campos   inválidos; cadastro não realizado.
