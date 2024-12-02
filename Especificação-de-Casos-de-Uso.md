@@ -3,8 +3,7 @@
 Descrição:
 Registra dados do aluno no sistema.
 
-Imagem contendo o caso de uso:
-[Insira a imagem aqui]
+![Adição de aluno](docs/useCase/Caso_de_Uso_01.png)
 
 ---
 
@@ -13,8 +12,7 @@ Imagem contendo o caso de uso:
 Descrição:
 Pesquisa por alunos cadastrados no sistema.
 
-Imagem contendo o caso de uso:
-[Insira a imagem aqui]
+![Adição de aluno](docs/useCase/Caso_de_Uso_02.png)
 
 ---
 
@@ -23,8 +21,7 @@ Imagem contendo o caso de uso:
 Descrição:
 Atualiza os dados pessoais de um aluno previamente cadastrado no sistema.
 
-Imagem contendo o caso de uso:
-[Insira a imagem aqui]
+![Adição de aluno](docs/useCase/Caso_de_Uso_03.png)
 
 ---
 
@@ -33,8 +30,7 @@ Imagem contendo o caso de uso:
 Descrição:
 Registra um professor no sistema.
 
-Imagem contendo o caso de uso:
-[Insira a imagem aqui]
+![Adição de aluno](docs/useCase/Caso_de_Uso_04.png)
 
 ---
 
@@ -43,9 +39,7 @@ Imagem contendo o caso de uso:
 Descrição:
 Pesquisa por professores cadastrados no sistema.
 
-Imagem contendo o caso de uso:
-[Insira a imagem aqui]
-
+![Adição de aluno](docs/useCase/Caso_de_Uso_05.png)
 ---
 
 ## CSU06 – Atualizar Professor
@@ -53,8 +47,7 @@ Imagem contendo o caso de uso:
 Descrição:
 Atualiza os dados pessoais de um professor previamente cadastrado no sistema.
 
-Imagem contendo o caso de uso:
-[Insira a imagem aqui]
+![Adição de aluno](docs/useCase/Caso_de_Uso_06.png)
 
 ---
 
@@ -63,8 +56,7 @@ Imagem contendo o caso de uso:
 Descrição:
 Registra uma Entidade no sistema.
 
-Imagem contendo o caso de uso:
-[Insira a imagem aqui]
+![Adição de aluno](docs/useCase/Caso_de_Uso_07.png)
 
 ---
 
@@ -73,8 +65,7 @@ Imagem contendo o caso de uso:
 Descrição:
 Pesquisa por entidades cadastradas no sistema.
 
-Imagem contendo o caso de uso:
-[Insira a imagem aqui]
+![Adição de aluno](docs/useCase/Caso_de_Uso_08.png)
 
 ---
 
@@ -83,5 +74,4 @@ Imagem contendo o caso de uso:
 Descrição:
 Atualiza os dados de uma Entidade previamente cadastrada no sistema.
 
-Imagem contendo o caso de uso:
-[Insira a imagem aqui]
+![Adição de aluno](docs/useCase/Caso_de_Uso_09.png)
