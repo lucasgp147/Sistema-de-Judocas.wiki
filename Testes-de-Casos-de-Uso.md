@@ -7,7 +7,7 @@ Este caso de uso testa o registro de um aluno no sistema, incluindo fluxos princ
 
 ID do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido | Observações
 -- | -- | -- | -- | -- | --
-C1 | Fluxo Principal: Cadastro   bem-sucedido de um aluno | Seguir o fluxo do caso de uso:   Adicionar Aluno | Aluno cadastrado com sucesso;   número de filiado gerado | [Sim/Não] | -
+C1 | Fluxo Principal: Cadastro   bem-sucedido de um aluno | Seguir o fluxo do caso de uso:   Adicionar Aluno | Aluno cadastrado com sucesso;   número de filiado gerado | [Sim] | O número de filiado não foi gerado nem confirmado ao cadastrar o aluno
 C2 | Fluxo Alternativo: Dados inválidos   fornecidos | Inserir dados inválidos e tentar   concluir o cadastro | Mensagem de erro sobre os campos   inválidos; cadastro não concluído | [Sim/Não] | -
 C3 | Fluxo Alternativo: Dados   obrigatórios ausentes | Não preencher campos obrigatórios   e tentar cadastrar | Mensagem de erro solicitando o   preenchimento dos campos obrigatórios | [Sim/Não] | -
 
@@ -19,7 +19,8 @@ Todos os   dados são válidos | Sim | Cadastro realizado | - | Sim
 Dados   obrigatórios ausentes | Não | Cadastro falha | "Preencher campos   obrigatórios" | Não
 Dados   inválidos fornecidos | Não | Cadastro falha | "Dados inválidos   fornecidos" | Não
 
-
+Print para o C1 Aluno cadastrado com sucesso porem não foi fornecido o número de filiado. 
+![image](https://github.com/user-attachments/assets/edd872d2-9b96-473c-9b18-da3f3f313359)
 
 ## Resultados dos Testes: **ADCIONAR NAS TABELAS DE DECISAO DUAS COLUNAS RESULTADO OBTIDO E CONCLUSAO**
 
