@@ -116,8 +116,8 @@ ID do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido 
 -- | -- | -- | -- | -- | --
 C1 | Fluxo   Principal: Cadastro bem-sucedido de um professor | Inserir   dados válidos no formulário de cadastro e concluir a operação. | Professor   cadastrado com sucesso; número de filiado gerado. | Parcialmente SIM | NOVO CADASTRO OK, CADASTRO DE ALUNO(não funciona)
 C2 | Fluxo   Alternativo: Dados inválidos fornecidos | Inserir   dados inválidos (ex.: CPF incorreto) e tentar concluir o cadastro. | Mensagem   de erro sobre os campos inválidos; cadastro não realizado. | NÃO | O sistema não faz validação de dados.
-C3 | Fluxo   Alternativo: Dados obrigatórios ausentes | Deixar   campos obrigatórios (ex.: nome ou CPF) em branco e tentar concluir o   cadastro. | Mensagem   de erro solicitando o preenchimento dos campos obrigatórios. | [Sim/Não] | -
-C4 | Fluxo   Alternativo: Professor já cadastrado | Tentar   cadastrar um professor já existente no sistema. | Mensagem   de "Professor já cadastrado". | [Sim/Não] | -
+C3 | Fluxo   Alternativo: Dados obrigatórios ausentes | Deixar   campos obrigatórios (ex.: nome ou CPF) em branco e tentar concluir o   cadastro. | Mensagem   de erro solicitando o preenchimento dos campos obrigatórios. | NÃO| NÃO OCORRE VERIFICAÇÃO DE PREENCHIMENTO NOS CAMPOS 
+C4 | Fluxo   Alternativo: Busca de professor | Tentar   buscar um professor já existente no sistema. | Mensagem   de "professor não encontrado". | [Sim/Não] | -
 
 
 ## Tabela de decisão(Adicionar Professor):
@@ -128,7 +128,7 @@ ID do   Cenário | Descrição | Passos | Ação Realizada (Devo Adicionar Profe
 C1 | Fluxo Principal: Cadastro   bem-sucedido de um professor | Inserir dados válidos no   formulário de cadastro e concluir a operação. | Professor cadastrado com sucesso;   número de filiado gerado.
 C2 | Fluxo Alternativo: Dados inválidos   fornecidos | Inserir dados inválidos (ex.: CPF   incorreto) e tentar concluir o cadastro. | Mensagem de erro sobre os campos   inválidos; cadastro não realizado.
 C3 | Fluxo Alternativo: Dados   obrigatórios ausentes | Deixar campos obrigatórios (ex.:   nome ou CPF) em branco e tentar concluir o cadastro. | Mensagem de erro solicitando o   preenchimento dos campos obrigatórios.
-C4 | Fluxo Alternativo: Professor já   cadastrado | Tentar cadastrar um professor já   existente no sistema. | Mensagem de "Professor já   cadastrado".
+C4 | Fluxo Alternativo: Busca de professor | Tentar Buscar um professor já existente no sistema ou inexistente. | Mensagem de "Professor encontrado ou não".
 
 Prints para o C1 Adicionar professor Ao tentar realizar o cadastro de um aluno como professor o sistema não puxa nenhum aluno já cadastrado para tal primeiro print e ao invés disso puxa os professores que já estão cadastrados. porém ao realizar o cadastro de um professor que não tem cadastro uma nova janela é aberta para tal e o cadastro se faz possível segundo print.
 print 1 
@@ -136,5 +136,11 @@ print 1
 print 2
 ![image](https://github.com/user-attachments/assets/448d337f-0b16-456f-beb4-0135aed337ff)
 
-Prints para o C2 Atualizar Professor, mesmo inserindo dados inválidos em todo o cadastro do professor (Nome, CPF, registro, e-mail, data de nascimento e endereço) o sistema realiza o cadastro do professor.
+Print para o C2 Atualizar Professor -  mesmo inserindo dados inválidos em todo o cadastro do professor (Nome, CPF, registro, e-mail, data de nascimento e endereço) o sistema realiza o cadastro do professor.
 ![image](https://github.com/user-attachments/assets/ef089091-90ba-453e-9e28-55ee090023b8)
+
+Prints para o C3 Atualizar Professor é possível realizar o cadastro do professor sem inserir nenhum dado, ou seja todos os dados(obrigatórios ou não) ausentes.
+![image](https://github.com/user-attachments/assets/0f37df45-f848-44bc-a529-312a8fca248a)
+
+Prints para o C4 Atualizar Professor ao tentar realizar a busca do professor a tela de desenvolvedores foi aberta e nao houve busca
+![image](https://github.com/user-attachments/assets/9cfe569f-c0d6-4774-b939-d93f3bb5dc5e)
