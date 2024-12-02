@@ -156,8 +156,8 @@ Pesquisa por professores cadastrados no sistema.
 
 D do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido | Resultado Obtido de acordo com o   esperado? | Observações
 -- | -- | -- | -- | -- | -- | --
-C1 | Fluxo Principal: Professor   encontrado | Inserir dados válidos sobre um   professor já cadastrado e realizar a busca. | Dados do professor exibidos   corretamente. | Dados exibidos corretamente. | Sim | -
-C2 | Fluxo Alternativo: Nenhum   professor encontrado | Buscar por um professor   inexistente no sistema. | Mensagem de erro: "Nenhum   professor encontrado". | Mensagem de erro exibida. | Sim | -
+C1 | Fluxo Principal: Professor   encontrado | Inserir dados válidos sobre um   professor já cadastrado e realizar a busca. | Dados do professor exibidos   corretamente. | Dados exibidos corretamente. | NÁO | Ao buscar pelo Registro FPIJ a busca não encontra mesmo o registro estando correto e cadastrado já ao buscar pelo nome abreviado acontece a mesma coisa de busca por aluno não encontra, só encontra ao buscar pelo nome completamente preenchido.
+C2 | Fluxo Alternativo: Nenhum   professor encontrado | Buscar por um professor   inexistente no sistema. | Mensagem de erro: "Nenhum   professor encontrado". | Mensagem de erro exibida. | Não | Ao buscar um professor inexistente no sistema nenhum aviso é dado pelo sistema apenas é atualizada para uma tabela vazia que nem na "BUSCAR ALUNO"
 
 
 ## Tabela de decisão(Buscar Professor):
@@ -169,14 +169,17 @@ Professor   não encontrado | Não | Busca falha | "Nenhum professor   encontrad
 
 
 
-
+Prints para o C1 Buscar Professor Ao buscar pelo Registro FPIJ a busca não encontra mesmo o registro estando correto e cadastrado já ao buscar pelo nome abreviado acontece a mesma coisa de busca por aluno não encontra, só encontra ao buscar pelo nome completamente preenchido.
 print 1 ao abrir a busca de professores
 ![image](https://github.com/user-attachments/assets/7d450d76-c37a-4f03-82d6-5a9c274eb4dc)
+print 2 ao buscar pelo registro do professor
 ![image](https://github.com/user-attachments/assets/fdf56999-95e9-4990-a16f-45c1ac91f158)
-print 2 ao buscar pelo registro
+print 3 ao buscar pelo nome escrito somente uma parte
+![image](https://github.com/user-attachments/assets/4653a604-205b-450b-a0db-8d3229240887)
+print 4 ao buscar pelo nome completo retorna com sucesso
 
-Prints para o C4 Atualizar Professor ao tentar realizar a busca do professor REGISTRO 4 PRIMEIRO PRINT a tela de desenvolvedores foi aberta e nao houve busca PRINT 2 DA TELA DE RETORNO
-
+Prints para o C2 Buscar Professor Ao buscar um professor inexistente no sistema nenhum aviso é dado pelo sistema apenas é atualizada para uma tabela vazia que nem na "BUSCAR ALUNO"
+![image](https://github.com/user-attachments/assets/12712e8b-0d2f-4890-a124-dbc38f4d7b47)
 
 
 # Teste: Atualizar Professor
@@ -186,12 +189,10 @@ Atualiza os dados pessoais de um professor previamente cadastrado no sistema.
 
 ID do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido | Resultado Obtido de acordo com o   esperado? | Observações
 -- | -- | -- | -- | -- | -- | --
-C1 | Fluxo Principal: Atualização   bem-sucedida de um professor | Inserir dados válidos de um   professor já cadastrado e realizar a atualização. | Dados do professor atualizados com   sucesso. | Dados atualizados com sucesso. | Sim | -
-C2 | Fluxo Alternativo: Dados inválidos   fornecidos | Inserir dados inválidos ao   atualizar os dados do professor. | Mensagem de erro: "Dados   inválidos fornecidos". | Mensagem de erro exibida. | Sim | -
-C3 | Fluxo Alternativo: Dados   obrigatórios ausentes | Deixar campos obrigatórios em   branco ao tentar atualizar os dados. | Mensagem de erro: "Preencher   campos obrigatórios". | Mensagem de erro exibida. | Sim | -
-C4 | Fluxo Alternativo: Professor não   encontrado | Tentar atualizar um professor   inexistente no sistema. | Mensagem de erro: "Professor   não encontrado". | Mensagem de erro exibida. | Sim | -
-
-
+C1 | Fluxo Principal: Atualização   bem-sucedida de um professor | Inserir dados válidos de um   professor já cadastrado e realizar a atualização. | Dados do professor atualizados com   sucesso. | Dados atualizados com sucesso. | Sim | Dados   do professor atualizados com sucesso. | Sim | Sucesso em todos os pontos!
+C2 | Fluxo Alternativo: Dados inválidos   fornecidos | Inserir dados inválidos ao   atualizar os dados do professor. | Mensagem de erro: "Dados   inválidos fornecidos". | Mensagem de erro exibida. | NÃO| A validação não é feita e é possível inserir dados inválidos.
+C3 | Fluxo Alternativo: Dados   obrigatórios ausentes | Deixar campos obrigatórios em   branco ao tentar atualizar os dados. | Mensagem de erro: "Preencher   campos obrigatórios". | Mensagem de erro exibida. | NÃO | O sistema permite deixar dados obrigatórios ausentes(em branco.)
+C4 | Fluxo Alternativo: Professor não   encontrado | Tentar atualizar um professor   inexistente no sistema. | Mensagem de erro: "Professor   não encontrado". | Mensagem de erro exibida. | Sim | Não é possível atualizar alunos inexistentes pois se faz necessário o clique na tabela de alunos para "acessa-los"
 
 
 ## Tabela de decisão(Atualizar Professor):
@@ -204,10 +205,22 @@ Dados   obrigatórios ausentes | Não | Atualização falha | "Preencher campos 
 Professor   não encontrado | Não | Atualização falha | "Professor não   encontrado" | Não
 
 
+Prints para o C1 Atualizar Professor Ao selecionar atualizar professor e aberta a tela de edição dos dados e ao atualizar é realizada a atualização com sucesso
+PRINT 1 PROFESSOR "123..."(NUMEROS) ATUALIZADO
+![image](https://github.com/user-attachments/assets/b399856d-c9f7-40f3-bff3-e6ccdddedb9c)
+Print 2 atualização bem sucedida
+![image](https://github.com/user-attachments/assets/cce84df4-a324-4e7d-8f06-4dafccd8f1d0)
 
+Prints para o C2 Atualizar Professor Ao INSERIR DADOS INVALIDOS atualizaNDO professor É aberta a tela de edição dos dados e ao atualizar é retornado "atualização com sucesso"
+Print 1 Atualizando o professor ABCDEF
+![image](https://github.com/user-attachments/assets/bfb50f1d-63ce-4b9a-8eff-f636fe4b133f)
 
-#PRINTS PRINTS PRINTS
-Prints para o C4 Atualizar Professor ao tentar realizar a busca do professor REGISTRO 4 PRIMEIRO PRINT a tela de desenvolvedores foi aberta e nao houve busca PRINT 2 DA TELA DE RETORNO
+Prints para o C3 Atualizar Professor O sistema permite deixar dados obrigatórios ausentes(em branco.)
+Print 1 deixando o professor "@@!$@!!%%%" em branco(espaços obrigatório)
+![image](https://github.com/user-attachments/assets/5d2fde48-f559-40d9-aa62-9821cd7c0803)
+
+Prints para o C4 Atualizar Professor Não é possível atualizar alunos inexistentes pois se faz necessário o clique na tabela de alunos para "acessa-los"
+![image](https://github.com/user-attachments/assets/05b3a3f8-1608-4e3c-9ea7-cf9f5feabc07)
 
 
 
@@ -218,9 +231,9 @@ Registrar uma Entidade no sistema.
 
 ID do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido | Resultado Obtido de acordo com o   esperado? | Observações
 -- | -- | -- | -- | -- | -- | --
-C1 | Fluxo Principal: Cadastro   bem-sucedido de uma entidade | Inserir dados válidos sobre uma   nova entidade e realizar o cadastro. | Entidade cadastrada com sucesso. | Entidade cadastrada com sucesso. | Sim | -
-C2 | Fluxo Alternativo: Dados inválidos   fornecidos | Inserir dados inválidos sobre a   entidade e tentar realizar o cadastro. | Mensagem de erro: "Dados   inválidos fornecidos". | Mensagem de erro exibida. | Sim | -
-C3 | Fluxo Alternativo: Dados   obrigatórios ausentes | Deixar campos obrigatórios em   branco ao tentar cadastrar a entidade. | Mensagem de erro: "Preencher   campos obrigatórios". | Mensagem de erro exibida. | Sim | -
+C1 | Fluxo Principal: Cadastro   bem-sucedido de uma entidade | Inserir dados válidos sobre uma   nova entidade e realizar o cadastro. | Entidade cadastrada com sucesso. | Entidade cadastrada com sucesso. | Sim | Sucesso ao adicionar entidade
+C2 | Fluxo Alternativo: Dados inválidos   fornecidos | Inserir dados inválidos sobre a entidade e tentar realizar o cadastro. | Mensagem de erro: "Dados   inválidos fornecidos". | Mensagem de erro exibida. | NÃO| O sistema não faz a validação de nenhum campo ao adicionar entidade
+C3 | Fluxo Alternativo: Dados   obrigatórios ausentes | Deixar campos obrigatórios em   branco ao tentar cadastrar a entidade. | Mensagem de erro: "Preencher   campos obrigatórios". | Mensagem de erro exibida. | NÃO | O SISTEMA PERMITE A INSERÇÃO DE UMA ENTIDADE COM TODOS OS DADOS EM BRANCO, SEM VALIDAÇÃO DE CAMPOS OBRIGATÓRIOS.
 
 
 
@@ -235,9 +248,21 @@ Dados   obrigatórios ausentes | Não | Cadastro falha | "Preencher campos   obr
 
 
 
-#PRINTS PRINTS PRINTS
-Prints para o C4 Atualizar Professor ao tentar realizar a busca do professor REGISTRO 4 PRIMEIRO PRINT a tela de desenvolvedores foi aberta e não houve busca PRINT 2 DA TELA DE RETORNO
+Prints para o C1 Adicionar Entidade
+Print 1 entidade adicionada com sucesso
+![image](https://github.com/user-attachments/assets/984dbf03-351d-4c4a-a836-bf2cad2ca8f1)
+Print 2 confirmação da adição da entidade
+![image](https://github.com/user-attachments/assets/05775976-83c9-466a-86d1-368ef28b34ae)
 
+
+Prints para o C2 Adicionar Entidade Sistema não valida nenhum campo
+print 1 todos os dados inseridos de maneira errada para verificação
+![image](https://github.com/user-attachments/assets/6dc86be4-e68a-4335-ae12-88f11716408b)
+
+
+Prints para o C3 Adicionar Entidade
+Print 1 é inserida uma entidade com todos os dados em branco(obrigatórios e não obrigatórios)
+![image](https://github.com/user-attachments/assets/267879bc-5378-4307-8cf4-f9cd060e0d02)
 
 
 # Teste: Buscar Entidade
@@ -245,9 +270,9 @@ Descrição
 ## Cenário do teste(Buscar Entidade):
 ID do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido | Resultado Obtido de acordo com o   esperado? | Observações
 -- | -- | -- | -- | -- | -- | --
-C1 | Fluxo Principal: Entidade   encontrada | Inserir dados válidos sobre uma   entidade e realizar a busca. | Dados da entidade exibidos   corretamente. | Dados exibidos corretamente. | Sim | -
-C2 | Fluxo Alternativo: Nenhuma   entidade encontrada | Buscar por uma entidade   inexistente no sistema. | Mensagem de erro: "Nenhuma   entidade encontrada". | Mensagem de erro exibida. | Sim | -
-C3 | Fluxo Alternativo: Dados   insuficientes fornecidos | Deixar de fornecer dados   suficientes para realizar a busca (ex.: nome incompleto ou dados incorretos). | Mensagem de erro:   "Informações insuficientes para busca". | Mensagem de erro exibida. | Sim | -
+C1 | Fluxo Principal: Entidade   encontrada | Inserir dados válidos sobre uma   entidade e realizar a busca. | Dados da entidade exibidos   corretamente. | Dados exibidos corretamente. | Parcialmente Sim | Sucesso Ao realizar a busca pela entidade com nome completo ela retorna sem problema mas ao realizar com apenas uma parte do nome a busca não é bem sucedida e nada é retornado.
+C2 | Fluxo Alternativo: Nenhuma   entidade encontrada | Buscar por uma entidade   inexistente no sistema. | Mensagem de erro: "Nenhuma   entidade encontrada". | Mensagem de erro exibida. | Sim | Nenhum aviso é retornado mas ao consultarmos uma entidade inexistente uma tabela em branco é retornada pelo sistema
+C3 | Fluxo Alternativo: Dados   insuficientes fornecidos | Deixar de fornecer dados   suficientes para realizar a busca (ex.: nome incompleto ou dados incorretos). | Mensagem de erro:   "Informações insuficientes para busca". | Mensagem de erro exibida. | NÃO| NENHUMA MENSAGEM DE ERRO É RETORNADA E NADA ACONTECE.
 
 
 ## Tabela de decisão(Buscar Entidade):
@@ -261,9 +286,25 @@ Dados   insuficientes fornecidos | Não | Busca falha | "Informações insuficie
 
 
 
+Prints para o C1 Buscar Entidade
+print 1 busca pelo nome abreviado(incompleto)
+![image](https://github.com/user-attachments/assets/19a04d3c-d0e5-47da-b8d4-c710fffe2cc1)
+Print 2 Busca pelo nome completo de uma entidade
+![image](https://github.com/user-attachments/assets/4ee0eaed-a8bc-4daf-8340-19e2334ba4ae)
 
-#PRINTS PRINTS PRINTS
-Prints para o C4 Atualizar Professor ao tentar realizar a busca do professor REGISTRO 4 PRIMEIRO PRINT a tela de desenvolvedores foi aberta e nao houve busca PRINT 2 DA TELA DE RETORNO
+Prints para o C2 Buscar Entidade
+Print 1 lista das entidade cadastradas
+![image](https://github.com/user-attachments/assets/4ee0eaed-a8bc-4daf-8340-19e2334ba4ae)
+Print 2 Entidade inexistente 
+![image](https://github.com/user-attachments/assets/793b9e04-6c2d-41f3-9b95-a9eb8944e252)
+
+
+
+
+Prints para o C3 Buscar Entidade
+Print 1 buscar por entidade com dado em branco nada acontece!
+![image](https://github.com/user-attachments/assets/aad40993-354b-45a5-bcbb-dd96b2e2016f)
+
 
 
 # Teste: Atualizar Entidade
@@ -273,10 +314,10 @@ Atualiza os dados de uma Entidade previamente cadastrada no sistema.
 
 ID do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido | Resultado Obtido de acordo com o   esperado? | Observações
 -- | -- | -- | -- | -- | -- | --
-C1 | Fluxo Principal: Atualização   bem-sucedida de uma entidade | Inserir dados válidos de uma   entidade já cadastrada e realizar a atualização. | Dados da entidade atualizados com   sucesso. | Dados atualizados com sucesso. | Sim | -
-C2 | Fluxo Alternativo: Dados inválidos   fornecidos | Inserir dados inválidos ao   atualizar a entidade. | Mensagem de erro: "Dados   inválidos fornecidos". | Mensagem de erro exibida. | Sim | -
-C3 | Fluxo Alternativo: Dados   obrigatórios ausentes | Deixar campos obrigatórios em   branco ao tentar atualizar os dados. | Mensagem de erro: "Preencher   campos obrigatórios". | Mensagem de erro exibida. | Sim | -
-C4 | Fluxo Alternativo: Entidade não   encontrada | Tentar atualizar uma entidade   inexistente no sistema. | Mensagem de erro: "Entidade   não encontrada". | Mensagem de erro exibida. | Sim | -
+C1 | Fluxo Principal: Atualização   bem-sucedida de uma entidade | Inserir dados válidos de uma   entidade já cadastrada e realizar a atualização. | Dados da entidade atualizados com   sucesso. | Dados atualizados com sucesso. | Sim | Sucesso
+C2 | Fluxo Alternativo: Dados inválidos   fornecidos | Inserir dados inválidos ao   atualizar a entidade. | Mensagem de erro: "Dados   inválidos fornecidos". | Mensagem de erro exibida. | NÃO| FOI POSSIVEL ALTERAR UMA ENTIDADE COM DADOS INVALIDOS
+C3 | Fluxo Alternativo: Dados   obrigatórios ausentes | Deixar campos obrigatórios em   branco ao tentar atualizar os dados. | Mensagem de erro: "Preencher   campos obrigatórios". | Mensagem de erro exibida. | NÃO| Foi possível realizar a alteração dos dados da entidade ao deixar todos os dados em branco
+C4 | Fluxo Alternativo: Entidade não   encontrada | Tentar atualizar uma entidade   inexistente no sistema. | Mensagem de erro: "Entidade   não encontrada". | Mensagem de erro exibida. | Sim | Sucesso impossível atualizar entidade inexistente por ter que escolher na tabela de entidades existentes qual entidade deseja alterar.
 
 
 ## Tabela de decisão(Atualizar Entidade):
@@ -290,7 +331,21 @@ Dados   obrigatórios ausentes | Não | Atualização falha | "Preencher campos 
 Entidade   não encontrada | Não | Atualização falha | "Entidade não   encontrada" | Não
 
 
+Prints para o C1 Atualizar Entidade 
+Print1 entidade atualizada com sucesso.
+![image](https://github.com/user-attachments/assets/3e6af4c3-ddba-413f-8ae3-4531d94d047c)
 
-#PRINTS PRINTS PRINTS
-Prints para o C4 Atualizar Professor ao tentar realizar a busca do professor REGISTRO 4 PRIMEIRO PRINT a tela de desenvolvedores foi aberta e nao houve busca PRINT 2 DA TELA DE RETORNO
+
+Prints para o C2 Atualizar Entidade 
+Print 1 dados inválidos inseridos e mensagem "Entidade alterada com sucesso" retornada
+![image](https://github.com/user-attachments/assets/74465a22-d4e2-49da-bd20-bb05ae04e49c)
+
+Prints para o C3 Atualizar Entidade 
+Print 1 alteração de entidade feita com dados em branco com sucesso 
+![image](https://github.com/user-attachments/assets/14db18fb-7910-4999-9b9f-fcb10db6c8d2)
+
+Prints para o C4 Atualizar Entidade 
+Print 1 É possível realizar a alteração apenas das entidade listadas e já registradas.
+![image](https://github.com/user-attachments/assets/d68883ab-e5ff-414f-9d33-d79d47c317be)
+
 
