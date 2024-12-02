@@ -1,5 +1,5 @@
 ## Diagrama dos Casos de Uso
-![](https://github.com/lucasgp147/Sistema-de-Judocas/blob/master/docs/Diagrama%20de%20Casos%20de%20Uso.PNG)
+[![](https://github.com/lucasgp147/Sistema-de-Judocas/blob/master/docs/Diagrama%20de%20Casos%20de%20Uso.PNG)](https://github.com/lucasgp147/Sistema-de-Judocas/blob/change/wiki/docs/useCase/Diagrama%20de%20Casos%20de%20Uso.PNG)
 
 ## Descrição dos Casos de Uso
 <details>
