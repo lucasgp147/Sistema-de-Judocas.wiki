@@ -39,8 +39,8 @@ Este caso de uso testa a funcionalidade de busca de alunos já cadastrados no si
 ID do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido de acordo com o esperado? | Observações
 -- | -- | -- | -- | -- | --
 C1 | Fluxo   Principal: Aluno encontrado | Buscar   por um aluno existente no sistema, fornecendo dados corretos (ex.: nome ou   número de filiado). | Dados   do aluno exibidos corretamente. | Parcialmente Sim | Busca do aluno realizada com sucesso se o nome completo for escrito ao escrever somente o primeiro nome o sistema não encontra.
-C2 | Fluxo   Alternativo: Aluno não encontrado | Buscar por um aluno inexistente no sistema, fornecendo dados corretos (ex.: nome ou   número de filiado). | Mensagem   de "Aluno não encontrado" exibida. | [Sim/Não] | -
-C3 | Fluxo   Alternativo: Dados insuficientes para busca | Tentar   buscar um aluno sem fornecer informações suficientes (ex.: deixar campos de   busca vazios). | Mensagem   de "Informações insuficientes para busca". | [Sim/Não] | -
+C2 | Fluxo   Alternativo: Aluno não encontrado | Buscar por um aluno inexistente no sistema, fornecendo dados corretos (ex.: nome ou   número de filiado). | Mensagem   de "Aluno não encontrado" exibida. | NÃO | -
+
 
 
 ## Tabela de decisão(Buscar Aluno):
@@ -58,6 +58,9 @@ Print 1 C1
 Print 2 C1
 ![image](https://github.com/user-attachments/assets/de8c0a72-7349-48f1-9032-1341ef45e2ac)
 
+
+Print para o C2 Tentativa de Busca de um aluno inexistente realizada e nada é informada apenas não aparece a tabela de nomesvide os print abaixo. 
+![image](https://github.com/user-attachments/assets/b0f6f563-1661-4f44-8c71-b909cbb90737)
 
 
 # Teste: Atualizar Aluno
