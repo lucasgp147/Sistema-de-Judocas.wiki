@@ -38,8 +38,8 @@ Este caso de uso testa a funcionalidade de busca de alunos já cadastrados no si
 
 ID do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido de acordo com o esperado? | Observações
 -- | -- | -- | -- | -- | --
-C1 | Fluxo   Principal: Aluno encontrado | Buscar   por um aluno existente no sistema, fornecendo dados corretos (ex.: nome ou   número de filiado). | Dados   do aluno exibidos corretamente. | Parcialmente Sim | -
-C2 | Fluxo   Alternativo: Aluno não encontrado | Buscar   por um aluno inexistente no sistema, fornecendo dados corretos (ex.: nome ou   número de filiado). | Mensagem   de "Aluno não encontrado" exibida. | [Sim/Não] | -
+C1 | Fluxo   Principal: Aluno encontrado | Buscar   por um aluno existente no sistema, fornecendo dados corretos (ex.: nome ou   número de filiado). | Dados   do aluno exibidos corretamente. | Parcialmente Sim | Busca do aluno realizada com sucesso se o nome completo for escrito ao escrever somente o primeiro nome o sistema não encontra.
+C2 | Fluxo   Alternativo: Aluno não encontrado | Buscar por um aluno inexistente no sistema, fornecendo dados corretos (ex.: nome ou   número de filiado). | Mensagem   de "Aluno não encontrado" exibida. | [Sim/Não] | -
 C3 | Fluxo   Alternativo: Dados insuficientes para busca | Tentar   buscar um aluno sem fornecer informações suficientes (ex.: deixar campos de   busca vazios). | Mensagem   de "Informações insuficientes para busca". | [Sim/Não] | -
 
 
@@ -52,7 +52,7 @@ Aluno   existe no sistema | Sim | Dados exibidos | - | Sim
 Aluno não   existe no sistema | Não | Busca falha | "Aluno não encontrado" | Não
 Dados   insuficientes fornecidos | Não | Busca falha | "Informações insuficientes   para busca" | Não
 
-Print para o C1 Busca do aluno realizada com sucesso se o nome completo for escrito ao escrever somente o primeiro nome o sistema não econtra vide os 2 prints abaixo. 
+Print para o C1 Busca do aluno realizada com sucesso se o nome completo for escrito ao escrever somente o primeiro nome o sistema não encontra vide os 2 prints abaixo. 
 Print 1 C1
 ![image](https://github.com/user-attachments/assets/8ea92175-52ee-4c5a-bdf7-7e9ce85161d8)
 Print 2 C1
