@@ -15,6 +15,15 @@ O sistema é uma aplicação para gerenciar competições de judocas, com funcio
 ## Diagrama dos Casos de Uso
 ![](https://github.com/lucasgp147/Sistema-de-Judocas/blob/master/docs/Diagrama%20de%20Casos%20de%20Uso.PNG)
 
+<details>
+  <summary>💼 Casos de uso (Clique para expandir)</summary>
+
+  - **UC001 - Realiza Agendamento**: funcionalidade na qual o cliente irá solicitar o agendamento do serviço escolhido.
+  - **UC002 - Realiza Serviço**: funcionalidade na qual efetivamente estará sendo executado o serviço contratado.
+  - **UC003 - Realiza Pagamento**: funcionalidade na qual o cliente irá fazer o pagamento do serviço contratado.
+  - **UC004 - Avalia Prestador**: funcionalidade na qual o cliente deverá executar ao finalizar o serviço e o pagamento, avaliando o serviço com o objetivo de criar um histórico.
+
+</details>
 ## 1.3  Especificação dos Casos de Uso
 ### 1.3.1 CSU01 – Adicionar aluno
 ![image](https://github.com/user-attachments/assets/ce56f8bd-ad05-4a06-b3da-d08ae0c010ca)
