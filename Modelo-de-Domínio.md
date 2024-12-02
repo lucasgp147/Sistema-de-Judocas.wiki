@@ -10,4 +10,4 @@ Este é o diagrama do modelo de domínio do Sistema de Judocas:
 
 
 ## Diagrama
-![image](https://github.com/user-attachments/assets/52d220cf-b3bb-421a-8dce-d8f3c26ce4f9)
+![Diagrama de Modelo de Dominio](https://github.com/lucasgp147/Sistema-de-Judocas/blob/change/wiki/docs/modelo_de_dominio.png)
