@@ -10,6 +10,8 @@ Bem-vindo à Wiki do projeto **Sistema de Judocas**! Aqui você encontrará toda
 5. [Configuração do Sistema](configuracao-do-sistema)
 6. [Guia de Contribuição](guia-de-contribuicao)
 
+
+# GRUPO
 - Henrique Kenji RA: 22.121.030-5
 
 - Lucas Guglielmi Pereira RA: 22.121.013-1
