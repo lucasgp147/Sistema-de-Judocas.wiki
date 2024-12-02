@@ -30,12 +30,11 @@ Este caso de uso testa a funcionalidade de busca de alunos já cadastrados no si
 ## Cenário do teste(Buscar Aluno):
 
 
-ID do   Cenário | Descrição | Passos | Resultado Esperado
--- | -- | -- | --
-C1 | Fluxo Principal: Aluno encontrado | Buscar por um aluno existente no   sistema, fornecendo dados corretos (ex.: nome ou número de filiado). | Dados do aluno exibidos   corretamente.
-C2 | Fluxo Alternativo: Aluno não   encontrado | Buscar por um aluno inexistente no   sistema, fornecendo dados corretos (ex.: nome ou número de filiado). | Mensagem de "Aluno não   encontrado" exibida.
-C3 | Fluxo Alternativo: Dados   insuficientes para busca | Tentar buscar um aluno sem   fornecer informações suficientes (ex.: deixar campos de busca vazios). | Mensagem de "Informações   insuficientes para busca".
-
+ID do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido | Observações
+-- | -- | -- | -- | -- | --
+C1 | Fluxo   Principal: Aluno encontrado | Buscar   por um aluno existente no sistema, fornecendo dados corretos (ex.: nome ou   número de filiado). | Dados   do aluno exibidos corretamente. | [Sim/Não] | -
+C2 | Fluxo   Alternativo: Aluno não encontrado | Buscar   por um aluno inexistente no sistema, fornecendo dados corretos (ex.: nome ou   número de filiado). | Mensagem   de "Aluno não encontrado" exibida. | [Sim/Não] | -
+C3 | Fluxo   Alternativo: Dados insuficientes para busca | Tentar   buscar um aluno sem fornecer informações suficientes (ex.: deixar campos de   busca vazios). | Mensagem   de "Informações insuficientes para busca". | [Sim/Não] | -
 
 
 ## Tabela de decisão(Buscar Aluno):
