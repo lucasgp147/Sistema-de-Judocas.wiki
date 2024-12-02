@@ -29,8 +29,6 @@ Print para o C3 dados insuficientes foram fornecidos e mesmo assim o cadastro fo
 ![image](https://github.com/user-attachments/assets/1021190d-1a00-4d07-aebb-b462f44050b9)
 
 
-## Resultados dos Testes: **ADCIONAR NAS TABELAS DE DECISAO DUAS COLUNAS RESULTADO OBTIDO E CONCLUSAO**
-
 # Teste: Buscar Aluno
 Descrição
 Este caso de uso testa a funcionalidade de busca de alunos já cadastrados no sistema.
@@ -38,7 +36,7 @@ Este caso de uso testa a funcionalidade de busca de alunos já cadastrados no si
 ## Cenário do teste(Buscar Aluno):
 
 
-ID do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido | Observações
+ID do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido de acordo com o esperado? | Observações
 -- | -- | -- | -- | -- | --
 C1 | Fluxo   Principal: Aluno encontrado | Buscar   por um aluno existente no sistema, fornecendo dados corretos (ex.: nome ou   número de filiado). | Dados   do aluno exibidos corretamente. | [Sim/Não] | -
 C2 | Fluxo   Alternativo: Aluno não encontrado | Buscar   por um aluno inexistente no sistema, fornecendo dados corretos (ex.: nome ou   número de filiado). | Mensagem   de "Aluno não encontrado" exibida. | [Sim/Não] | -
@@ -56,9 +54,6 @@ Dados   insuficientes fornecidos | Não | Busca falha | "Informações insuficie
 
 
 
-## Resultados dos Testes: **ADCIONAR NAS TABELAS DE DECISAO DUAS COLUNAS RESULTADO OBTIDO E CONCLUSAO adicionar imagens dos resultados obtidos e das entradas em todos abaixo**
-
-
 
 # Teste: Atualizar Aluno
 Descrição
@@ -67,7 +62,7 @@ Este caso de uso testa a atualização de dados de um aluno já cadastrado no si
 ## Cenário do teste(Atualizar Aluno):
 
 
-D do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido | Observações
+D do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido de acordo com o esperado? | Observações
 -- | -- | -- | -- | -- | --
 C1 | Fluxo   Principal: Atualização bem-sucedida | Atualizar   dados válidos de um aluno existente no sistema. | Dados   do aluno atualizados com sucesso. | [Sim/Não] | -
 C2 | Fluxo   Alternativo: Dados inválidos fornecidos | Tentar   atualizar os dados de um aluno com informações inválidas (ex.: CPF   incorreto). | Mensagem   de erro sobre os campos inválidos. | [Sim/Não] | -
@@ -88,7 +83,7 @@ Aluno não   encontrado | Não | Atualização falha | "Aluno não encontrado" |
 
 
 
-## Resultados dos Testes: **ADCIONAR NAS TABELAS DE DECISAO DUAS COLUNAS RESULTADO OBTIDO E CONCLUSAO**
+
 
 
 # Teste: Adicionar Professor
@@ -97,7 +92,7 @@ Este caso de uso testa o cadastro de um professor no sistema.
 
 ## Cenário do teste(Adicionar Professor):
 
-ID do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido | Observações
+ID do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido de acordo com o esperado? | Observações
 -- | -- | -- | -- | -- | --
 C1 | Fluxo   Principal: Cadastro bem-sucedido de um professor | Inserir   dados válidos no formulário de cadastro e concluir a operação. | Professor   cadastrado com sucesso; número de filiado gerado. | [Sim/Não] | -
 C2 | Fluxo   Alternativo: Dados inválidos fornecidos | Inserir   dados inválidos (ex.: CPF incorreto) e tentar concluir o cadastro. | Mensagem   de erro sobre os campos inválidos; cadastro não realizado. | [Sim/Não] | -
