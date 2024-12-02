@@ -1,6 +1,7 @@
 # Sistema de Judocas - Documentação
 
 Bem-vindo à Wiki do projeto **Sistema de Judocas**! Aqui você encontrará todas as informações sobre o sistema, sua estrutura, funcionalidades e como colaborar.
+![image](https://github.com/user-attachments/assets/152c3cdd-3f86-42ae-8442-d3889bbca52e)
 
 # GRUPO
 - Henrique Kenji RA: 22.121.030-5
