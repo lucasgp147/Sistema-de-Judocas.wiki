@@ -1,4 +1,4 @@
-# Modelo de Dominio
+# Modelo de Domínio
 ### Descrição
 - **Filiado**: Representa um aluno ou professor.
 - **Aluno**: Representa um participante das aulas.
@@ -10,3 +10,6 @@
 
 ### Diagrama
 ![Diagrama de Modelo de Dominio](https://github.com/lucasgp147/Sistema-de-Judocas/blob/change/wiki/docs/modelo_de_dominio.png)
+
+# Diagrama de Colaborações
+![Diagrama de Colaboração]()
