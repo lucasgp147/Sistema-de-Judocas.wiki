@@ -9,3 +9,9 @@ Bem-vindo à Wiki do projeto **Sistema de Judocas**! Aqui você encontrará toda
 4. [Especificação de Testes](especificacao-de-testes)
 5. [Configuração do Sistema](configuracao-do-sistema)
 6. [Guia de Contribuição](guia-de-contribuicao)
+
+- Henrique Kenji RA: 22.121.030-5
+
+- Lucas Guglielmi Pereira RA: 22.121.013-1
+
+- Vinicius Gabriel Ferreira Lopes RA: 22.121.095-8
