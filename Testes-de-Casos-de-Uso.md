@@ -72,8 +72,8 @@ Este caso de uso testa a atualização de dados de um aluno já cadastrado no si
 
 D do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido de acordo com o esperado? | Observações
 -- | -- | -- | -- | -- | --
-C1 | Fluxo   Principal: Atualização bem-sucedida | Atualizar   dados válidos de um aluno existente no sistema. | Dados   do aluno atualizados com sucesso. | [Sim/Não] | -
-C2 | Fluxo   Alternativo: Dados inválidos fornecidos | Tentar   atualizar os dados de um aluno com informações inválidas (ex.: CPF   incorreto). | Mensagem   de erro sobre os campos inválidos. | [Sim/Não] | -
+C1 | Fluxo   Principal: Atualização bem-sucedida | Atualizar   dados válidos de um aluno existente no sistema. | Dados   do aluno atualizados com sucesso. | Sim | Sucesso em todos os pontos!
+C2 | Fluxo   Alternativo: Dados inválidos fornecidos | Tentar   atualizar os dados de um aluno com informações inválidas (ex.: CPF   incorreto). | Mensagem   de erro sobre os campos inválidos. | Não | A validação não é feita e é possível inserir dados inválidos.
 C3 | Fluxo   Alternativo: Dados obrigatórios ausentes | Tentar   atualizar os dados do aluno deixando campos obrigatórios em branco. | Mensagem   de erro solicitando o preenchimento dos campos obrigatórios. | [Sim/Não] | -
 C4 | Fluxo   Alternativo: Aluno não encontrado no sistema | Tentar   atualizar os dados de um aluno que não existe no sistema. | Mensagem   de "Aluno não encontrado". | [Sim/Não] | -
 
@@ -90,7 +90,13 @@ Dados   inválidos fornecidos | Não | Atualização falha | "Dados inválidos  
 Aluno não   encontrado | Não | Atualização falha | "Aluno não encontrado" | Não
 
 
+Prints para o C1 Atualizar aluno Ao inserir registro o aluno é informado (primeiro print) na tabela que pode ser selecionada para edição dos dados(segundo print) e informa que os dados foram atualizados com sucesso e no terceiro print vemos que os dados realmente foram atualizados. 
+![image](https://github.com/user-attachments/assets/40e2f616-944f-465d-a2b9-44591db9d2da)
+![image](https://github.com/user-attachments/assets/e99ee05d-31d3-4aee-a952-816c21faa8c4)
+![image](https://github.com/user-attachments/assets/5293556a-ea2a-4e81-9c51-fe94ad935714)
 
+Prints para o C2 Atualizar aluno Ao inserir dados inválidos(CPF com caracteres alfabéticos) o sistema atualiza os dados mesmo assim
+![image](https://github.com/user-attachments/assets/56a073a6-9b1c-4f24-aebf-6bb913f09dbe)
 
 
 
