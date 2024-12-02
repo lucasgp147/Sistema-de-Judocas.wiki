@@ -7,8 +7,8 @@ Este caso de uso testa o registro de um aluno no sistema, incluindo fluxos princ
 
 ID do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido | Observações
 -- | -- | -- | -- | -- | --
-C1 | Fluxo Principal: Cadastro   bem-sucedido de um aluno | Seguir o fluxo do caso de uso:   Adicionar Aluno | Aluno cadastrado com sucesso;   número de filiado gerado | [Sim] | O número de filiado não foi gerado nem confirmado ao cadastrar o aluno
-C2 | Fluxo Alternativo: Dados inválidos   fornecidos | Inserir dados inválidos e tentar   concluir o cadastro | Mensagem de erro sobre os campos   inválidos; cadastro não concluído | [Sim/Não] | -
+C1 | Fluxo Principal: Cadastro   bem-sucedido de um aluno | Seguir o fluxo do caso de uso:   Adicionar Aluno | Aluno cadastrado com sucesso;   número de filiado gerado | Parcialmente Okay | O número de filiado não foi gerado nem confirmado ao cadastrar o aluno
+C2 | Fluxo Alternativo: Dados inválidos   fornecidos | Inserir dados inválidos e tentar   concluir o cadastro | Mensagem de erro sobre os campos   inválidos; cadastro não concluído | Não | dados inválidos foram fornecidos e mesmo assim o cadastra foi informado como "Aluno cadastrado com sucesso!". vide print 2 após as tabelas
 C3 | Fluxo Alternativo: Dados   obrigatórios ausentes | Não preencher campos obrigatórios   e tentar cadastrar | Mensagem de erro solicitando o   preenchimento dos campos obrigatórios | [Sim/Não] | -
 
 ## Tabela de decisão(Adicionar Aluno):
@@ -21,6 +21,10 @@ Dados   inválidos fornecidos | Não | Cadastro falha | "Dados inválidos   forn
 
 Print para o C1 Aluno cadastrado com sucesso porem não foi fornecido o número de filiado. 
 ![image](https://github.com/user-attachments/assets/edd872d2-9b96-473c-9b18-da3f3f313359)
+
+Print para o C2 dados inválidos foram fornecidos e mesmo assim o cadastra foi informado como "Aluno cadastrado com sucesso!". 
+![image](https://github.com/user-attachments/assets/357ec616-643f-41a8-b67d-6ce127e5d119)
+
 
 ## Resultados dos Testes: **ADCIONAR NAS TABELAS DE DECISAO DUAS COLUNAS RESULTADO OBTIDO E CONCLUSAO**
 
