@@ -50,7 +50,7 @@ Condição | Entrada Válida | Saída Esperada | Mensagem de Erro | Ação Reali
 -- | -- | -- | -- | --
 Aluno   existe no sistema | Sim | Dados exibidos | - | Sim
 Aluno não   existe no sistema | Não | Busca falha | "Aluno não encontrado" | Não
-Dados   insuficientes fornecidos | Não | Busca falha | "Informações insuficientes   para busca" | Não
+
 
 Print para o C1 Busca do aluno realizada com sucesso se o nome completo for escrito ao escrever somente o primeiro nome o sistema não encontra vide os 2 prints abaixo. 
 Print 1 C1
