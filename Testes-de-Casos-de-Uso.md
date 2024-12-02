@@ -145,3 +145,152 @@ Prints para o C3 Atualizar Professor é possível realizar o cadastro do profess
 Prints para o C4 Atualizar Professor ao tentar realizar a busca do professor REGISTRO 4 PRIMEIRO PRINT a tela de desenvolvedores foi aberta e nao houve busca PRINT 2 DA TELA DE RETORNO
 ![image](https://github.com/user-attachments/assets/7847c1cc-5ce6-4641-930a-1770ec10c3eb)
 ![image](https://github.com/user-attachments/assets/9cfe569f-c0d6-4774-b939-d93f3bb5dc5e)
+
+
+# Teste: Buscar Professor
+Descrição
+Pesquisa por professores cadastrados no sistema.
+
+
+## Cenário do teste(Buscar Professor):
+
+D do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido | Resultado Obtido de acordo com o   esperado? | Observações
+-- | -- | -- | -- | -- | -- | --
+C1 | Fluxo Principal: Professor   encontrado | Inserir dados válidos sobre um   professor já cadastrado e realizar a busca. | Dados do professor exibidos   corretamente. | Dados exibidos corretamente. | Sim | -
+C2 | Fluxo Alternativo: Nenhum   professor encontrado | Buscar por um professor   inexistente no sistema. | Mensagem de erro: "Nenhum   professor encontrado". | Mensagem de erro exibida. | Sim | -
+
+
+## Tabela de decisão(Buscar Professor):
+
+Condição | Entrada Válida | Saída Esperada | Mensagem de Erro | Ação Realizada (Devo exibir   professor?)
+-- | -- | -- | -- | --
+Professor   encontrado | Sim | Dados exibidos | - | Sim
+Professor   não encontrado | Não | Busca falha | "Nenhum professor   encontrado" | Não
+
+
+
+
+print 1 ao abrir a busca de professores
+![image](https://github.com/user-attachments/assets/7d450d76-c37a-4f03-82d6-5a9c274eb4dc)
+![image](https://github.com/user-attachments/assets/fdf56999-95e9-4990-a16f-45c1ac91f158)
+print 2 ao buscar pelo registro
+
+Prints para o C4 Atualizar Professor ao tentar realizar a busca do professor REGISTRO 4 PRIMEIRO PRINT a tela de desenvolvedores foi aberta e nao houve busca PRINT 2 DA TELA DE RETORNO
+
+
+
+# Teste: Atualizar Professor
+Descrição
+Atualiza os dados pessoais de um professor previamente cadastrado no sistema.
+## Cenário do teste(Atualizar Professor):
+
+ID do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido | Resultado Obtido de acordo com o   esperado? | Observações
+-- | -- | -- | -- | -- | -- | --
+C1 | Fluxo Principal: Atualização   bem-sucedida de um professor | Inserir dados válidos de um   professor já cadastrado e realizar a atualização. | Dados do professor atualizados com   sucesso. | Dados atualizados com sucesso. | Sim | -
+C2 | Fluxo Alternativo: Dados inválidos   fornecidos | Inserir dados inválidos ao   atualizar os dados do professor. | Mensagem de erro: "Dados   inválidos fornecidos". | Mensagem de erro exibida. | Sim | -
+C3 | Fluxo Alternativo: Dados   obrigatórios ausentes | Deixar campos obrigatórios em   branco ao tentar atualizar os dados. | Mensagem de erro: "Preencher   campos obrigatórios". | Mensagem de erro exibida. | Sim | -
+C4 | Fluxo Alternativo: Professor não   encontrado | Tentar atualizar um professor   inexistente no sistema. | Mensagem de erro: "Professor   não encontrado". | Mensagem de erro exibida. | Sim | -
+
+
+
+
+## Tabela de decisão(Atualizar Professor):
+
+Condição | Entrada Válida | Saída Esperada | Mensagem de Erro | Ação Realizada (Devo atualizar   professor?)
+-- | -- | -- | -- | --
+Dados   válidos fornecidos | Sim | Atualização realizada | - | Sim
+Dados   inválidos fornecidos | Não | Atualização falha | "Dados inválidos   fornecidos" | Não
+Dados   obrigatórios ausentes | Não | Atualização falha | "Preencher campos   obrigatórios" | Não
+Professor   não encontrado | Não | Atualização falha | "Professor não   encontrado" | Não
+
+
+
+
+#PRINTS PRINTS PRINTS
+Prints para o C4 Atualizar Professor ao tentar realizar a busca do professor REGISTRO 4 PRIMEIRO PRINT a tela de desenvolvedores foi aberta e nao houve busca PRINT 2 DA TELA DE RETORNO
+
+
+
+# Teste: Adicionar Entidade
+Descrição
+Registrar uma Entidade no sistema.
+## Cenário do teste(Adicionar Entidade):
+
+ID do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido | Resultado Obtido de acordo com o   esperado? | Observações
+-- | -- | -- | -- | -- | -- | --
+C1 | Fluxo Principal: Cadastro   bem-sucedido de uma entidade | Inserir dados válidos sobre uma   nova entidade e realizar o cadastro. | Entidade cadastrada com sucesso. | Entidade cadastrada com sucesso. | Sim | -
+C2 | Fluxo Alternativo: Dados inválidos   fornecidos | Inserir dados inválidos sobre a   entidade e tentar realizar o cadastro. | Mensagem de erro: "Dados   inválidos fornecidos". | Mensagem de erro exibida. | Sim | -
+C3 | Fluxo Alternativo: Dados   obrigatórios ausentes | Deixar campos obrigatórios em   branco ao tentar cadastrar a entidade. | Mensagem de erro: "Preencher   campos obrigatórios". | Mensagem de erro exibida. | Sim | -
+
+
+
+
+## Tabela de decisão(Adicionar Entidade):
+
+Condição | Entrada Válida | Saída Esperada | Mensagem de Erro | Ação Realizada (Devo cadastrar   entidade?)
+-- | -- | -- | -- | --
+Dados   válidos fornecidos | Sim | Cadastro realizado | - | Sim
+Dados   inválidos fornecidos | Não | Cadastro falha | "Dados inválidos   fornecidos" | Não
+Dados   obrigatórios ausentes | Não | Cadastro falha | "Preencher campos   obrigatórios" | Não
+
+
+
+#PRINTS PRINTS PRINTS
+Prints para o C4 Atualizar Professor ao tentar realizar a busca do professor REGISTRO 4 PRIMEIRO PRINT a tela de desenvolvedores foi aberta e não houve busca PRINT 2 DA TELA DE RETORNO
+
+
+
+# Teste: Buscar Entidade
+Descrição
+## Cenário do teste(Buscar Entidade):
+ID do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido | Resultado Obtido de acordo com o   esperado? | Observações
+-- | -- | -- | -- | -- | -- | --
+C1 | Fluxo Principal: Entidade   encontrada | Inserir dados válidos sobre uma   entidade e realizar a busca. | Dados da entidade exibidos   corretamente. | Dados exibidos corretamente. | Sim | -
+C2 | Fluxo Alternativo: Nenhuma   entidade encontrada | Buscar por uma entidade   inexistente no sistema. | Mensagem de erro: "Nenhuma   entidade encontrada". | Mensagem de erro exibida. | Sim | -
+C3 | Fluxo Alternativo: Dados   insuficientes fornecidos | Deixar de fornecer dados   suficientes para realizar a busca (ex.: nome incompleto ou dados incorretos). | Mensagem de erro:   "Informações insuficientes para busca". | Mensagem de erro exibida. | Sim | -
+
+
+## Tabela de decisão(Buscar Entidade):
+
+Condição | Entrada Válida | Saída Esperada | Mensagem de Erro | Ação Realizada (Devo exibir   entidade?)
+-- | -- | -- | -- | --
+Entidade   encontrada | Sim | Dados exibidos | - | Sim
+Entidade   não encontrada | Não | Busca falha | "Nenhuma entidade   encontrada" | Não
+Dados   insuficientes fornecidos | Não | Busca falha | "Informações insuficientes   para busca" | Não
+
+
+
+
+
+#PRINTS PRINTS PRINTS
+Prints para o C4 Atualizar Professor ao tentar realizar a busca do professor REGISTRO 4 PRIMEIRO PRINT a tela de desenvolvedores foi aberta e nao houve busca PRINT 2 DA TELA DE RETORNO
+
+
+# Teste: Atualizar Entidade
+Descrição
+Atualiza os dados de uma Entidade previamente cadastrada no sistema.
+## Cenário do teste(Atualizar Entidade):
+
+ID do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido | Resultado Obtido de acordo com o   esperado? | Observações
+-- | -- | -- | -- | -- | -- | --
+C1 | Fluxo Principal: Atualização   bem-sucedida de uma entidade | Inserir dados válidos de uma   entidade já cadastrada e realizar a atualização. | Dados da entidade atualizados com   sucesso. | Dados atualizados com sucesso. | Sim | -
+C2 | Fluxo Alternativo: Dados inválidos   fornecidos | Inserir dados inválidos ao   atualizar a entidade. | Mensagem de erro: "Dados   inválidos fornecidos". | Mensagem de erro exibida. | Sim | -
+C3 | Fluxo Alternativo: Dados   obrigatórios ausentes | Deixar campos obrigatórios em   branco ao tentar atualizar os dados. | Mensagem de erro: "Preencher   campos obrigatórios". | Mensagem de erro exibida. | Sim | -
+C4 | Fluxo Alternativo: Entidade não   encontrada | Tentar atualizar uma entidade   inexistente no sistema. | Mensagem de erro: "Entidade   não encontrada". | Mensagem de erro exibida. | Sim | -
+
+
+## Tabela de decisão(Atualizar Entidade):
+
+
+Condição | Entrada Válida | Saída Esperada | Mensagem de Erro | Ação Realizada (Devo atualizar   entidade?)
+-- | -- | -- | -- | --
+Dados   válidos fornecidos | Sim | Atualização realizada | - | Sim
+Dados   inválidos fornecidos | Não | Atualização falha | "Dados inválidos   fornecidos" | Não
+Dados   obrigatórios ausentes | Não | Atualização falha | "Preencher campos   obrigatórios" | Não
+Entidade   não encontrada | Não | Atualização falha | "Entidade não   encontrada" | Não
+
+
+
+#PRINTS PRINTS PRINTS
+Prints para o C4 Atualizar Professor ao tentar realizar a busca do professor REGISTRO 4 PRIMEIRO PRINT a tela de desenvolvedores foi aberta e nao houve busca PRINT 2 DA TELA DE RETORNO
+
