@@ -74,8 +74,8 @@ D do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido d
 -- | -- | -- | -- | -- | --
 C1 | Fluxo   Principal: Atualização bem-sucedida | Atualizar   dados válidos de um aluno existente no sistema. | Dados   do aluno atualizados com sucesso. | Sim | Sucesso em todos os pontos!
 C2 | Fluxo   Alternativo: Dados inválidos fornecidos | Tentar   atualizar os dados de um aluno com informações inválidas (ex.: CPF   incorreto). | Mensagem   de erro sobre os campos inválidos. | Não | A validação não é feita e é possível inserir dados inválidos.
-C3 | Fluxo   Alternativo: Dados obrigatórios ausentes | Tentar   atualizar os dados do aluno deixando campos obrigatórios em branco. | Mensagem   de erro solicitando o preenchimento dos campos obrigatórios. | [Sim/Não] | -
-C4 | Fluxo   Alternativo: Aluno não encontrado no sistema | Tentar   atualizar os dados de um aluno que não existe no sistema. | Mensagem   de "Aluno não encontrado". | [Sim/Não] | -
+C3 | Fluxo   Alternativo: Dados obrigatórios ausentes | Tentar   atualizar os dados do aluno deixando campos obrigatórios em branco. | Mensagem   de erro solicitando o preenchimento dos campos obrigatórios. | Não | O sistema permite deixar dados obrigatórios ausentes(em branco.)
+C4 | Fluxo   Alternativo: Aluno não encontrado no sistema | Tentar   atualizar os dados de um aluno que não existe no sistema. | Mensagem   de "Aluno não encontrado". | Sim | Não é possível atualizar alunos inexistentes pois se faz necessário o clique na tabela de alunos para "acessa-los"
 
 
 
@@ -95,8 +95,14 @@ Prints para o C1 Atualizar aluno Ao inserir registro o aluno é informado (prime
 ![image](https://github.com/user-attachments/assets/e99ee05d-31d3-4aee-a952-816c21faa8c4)
 ![image](https://github.com/user-attachments/assets/5293556a-ea2a-4e81-9c51-fe94ad935714)
 
-Prints para o C2 Atualizar aluno Ao inserir dados inválidos(CPF com caracteres alfabéticos) o sistema atualiza os dados mesmo assim
+Print para o C2 Atualizar aluno Ao inserir dados inválidos(CPF com caracteres alfabéticos) o sistema atualiza os dados mesmo assim
 ![image](https://github.com/user-attachments/assets/56a073a6-9b1c-4f24-aebf-6bb913f09dbe)
+
+Print para o C3 Atualizar aluno Ao remover os dados obrigatorios (Nome e CPF) o sistema atualiza os dados mesmo assim e permite a atualização.
+![image](https://github.com/user-attachments/assets/23bd8004-0c13-4a61-91bb-4ce3f4d05754)
+
+Print para o C4 Atualizar aluno Não é possível atualizar alunos inexistentes.
+![image](https://github.com/user-attachments/assets/3550ee87-2433-45e4-8f54-23c0107b8814)
 
 
 
@@ -124,5 +130,10 @@ C2 | Fluxo Alternativo: Dados inválidos   fornecidos | Inserir dados inválidos
 C3 | Fluxo Alternativo: Dados   obrigatórios ausentes | Deixar campos obrigatórios (ex.:   nome ou CPF) em branco e tentar concluir o cadastro. | Mensagem de erro solicitando o   preenchimento dos campos obrigatórios.
 C4 | Fluxo Alternativo: Professor já   cadastrado | Tentar cadastrar um professor já   existente no sistema. | Mensagem de "Professor já   cadastrado".
 
+Prints para o C1 Adicionar professor Ao tentar realizar o cadastro de um aluno como professor o sistema não puxa nenhum aluno já cadastrado para tal primeiro print e ao invés disso puxa os professores que já estão cadastrados. porém ao realizar o cadastro de um professor que não tem cadastro uma nova janela é aberta para tal e o cadastro se faz possível segundo print.
+print 1 
+![image](https://github.com/user-attachments/assets/95dde9d8-b6ca-4dd9-9b10-9295b5b693bf)
+print 2
+![image](https://github.com/user-attachments/assets/448d337f-0b16-456f-beb4-0135aed337ff)
 
-## Resultados dos Testes: **ADCIONAR NAS TABELAS DE DECISAO DUAS COLUNAS RESULTADO OBTIDO E CONCLUSAO**
+Prints para o C2
