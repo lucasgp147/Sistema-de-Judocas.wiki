@@ -28,7 +28,3 @@ O sistema é uma aplicação para gerenciar competições de judocas, com funcio
   - **CSU08 – Buscar Entidade**: Pesquisa por entidades cadastradas no sistema.
   - **CSU09 – Atualizar Entidade**: Atualiza os dados de uma Entidade previamente cadastrada no sistema.
 </details>
-
-## 2.1 Diagrama de Classes
-![image](https://github.com/user-attachments/assets/7c92605b-5534-41f1-ba0f-630bd185f3e5)
-
