@@ -59,13 +59,12 @@ Este caso de uso testa a atualização de dados de um aluno já cadastrado no si
 ## Cenário do teste(Atualizar Aluno):
 
 
-
-ID do   Cenário | Descrição | Passos | Resultado Esperado
--- | -- | -- | --
-C1 | Fluxo Principal: Atualização   bem-sucedida | Atualizar dados válidos de um   aluno existente no sistema. | Dados do aluno atualizados com   sucesso.
-C2 | Fluxo Alternativo: Dados inválidos   fornecidos | Tentar atualizar os dados de um   aluno com informações inválidas (ex.: CPF incorreto). | Mensagem de erro sobre os campos   inválidos.
-C3 | Fluxo Alternativo: Dados   obrigatórios ausentes | Tentar atualizar os dados do aluno   deixando campos obrigatórios em branco. | Mensagem de erro solicitando o   preenchimento dos campos obrigatórios.
-C4 | Fluxo Alternativo: Aluno não   encontrado no sistema | Tentar atualizar os dados de um   aluno que não existe no sistema. | Mensagem de "Aluno não   encontrado".
+D do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido | Observações
+-- | -- | -- | -- | -- | --
+C1 | Fluxo   Principal: Atualização bem-sucedida | Atualizar   dados válidos de um aluno existente no sistema. | Dados   do aluno atualizados com sucesso. | [Sim/Não] | -
+C2 | Fluxo   Alternativo: Dados inválidos fornecidos | Tentar   atualizar os dados de um aluno com informações inválidas (ex.: CPF   incorreto). | Mensagem   de erro sobre os campos inválidos. | [Sim/Não] | -
+C3 | Fluxo   Alternativo: Dados obrigatórios ausentes | Tentar   atualizar os dados do aluno deixando campos obrigatórios em branco. | Mensagem   de erro solicitando o preenchimento dos campos obrigatórios. | [Sim/Não] | -
+C4 | Fluxo   Alternativo: Aluno não encontrado no sistema | Tentar   atualizar os dados de um aluno que não existe no sistema. | Mensagem   de "Aluno não encontrado". | [Sim/Não] | -
 
 
 
