@@ -89,14 +89,12 @@ Este caso de uso testa o cadastro de um professor no sistema.
 
 ## Cenário do teste(Adicionar Professor):
 
-
-ID do   Cenário | Descrição | Passos | Resultado Esperado
--- | -- | -- | --
-C1 | Fluxo Principal: Cadastro   bem-sucedido de um professor | Inserir dados válidos no   formulário de cadastro e concluir a operação. | Professor cadastrado com sucesso;   número de filiado gerado.
-C2 | Fluxo Alternativo: Dados inválidos   fornecidos | Inserir dados inválidos (ex.: CPF   incorreto) e tentar concluir o cadastro. | Mensagem de erro sobre os campos   inválidos; cadastro não realizado.
-C3 | Fluxo Alternativo: Dados   obrigatórios ausentes | Deixar campos obrigatórios (ex.:   nome ou CPF) em branco e tentar concluir o cadastro. | Mensagem de erro solicitando o   preenchimento dos campos obrigatórios.
-C4 | Fluxo Alternativo: Professor já   cadastrado | Tentar cadastrar um professor já   existente no sistema. | Mensagem de "Professor já   cadastrado".
-
+ID do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido | Observações
+-- | -- | -- | -- | -- | --
+C1 | Fluxo   Principal: Cadastro bem-sucedido de um professor | Inserir   dados válidos no formulário de cadastro e concluir a operação. | Professor   cadastrado com sucesso; número de filiado gerado. | [Sim/Não] | -
+C2 | Fluxo   Alternativo: Dados inválidos fornecidos | Inserir   dados inválidos (ex.: CPF incorreto) e tentar concluir o cadastro. | Mensagem   de erro sobre os campos inválidos; cadastro não realizado. | [Sim/Não] | -
+C3 | Fluxo   Alternativo: Dados obrigatórios ausentes | Deixar   campos obrigatórios (ex.: nome ou CPF) em branco e tentar concluir o   cadastro. | Mensagem   de erro solicitando o preenchimento dos campos obrigatórios. | [Sim/Não] | -
+C4 | Fluxo   Alternativo: Professor já cadastrado | Tentar   cadastrar um professor já existente no sistema. | Mensagem   de "Professor já cadastrado". | [Sim/Não] | -
 
 
 ## Tabela de decisão(Adicionar Professor):
