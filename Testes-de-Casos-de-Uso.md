@@ -39,7 +39,7 @@ Este caso de uso testa a funcionalidade de busca de alunos já cadastrados no si
 ID do   Cenário | Descrição | Passos | Resultado Esperado | Resultado Obtido de acordo com o esperado? | Observações
 -- | -- | -- | -- | -- | --
 C1 | Fluxo   Principal: Aluno encontrado | Buscar   por um aluno existente no sistema, fornecendo dados corretos (ex.: nome ou   número de filiado). | Dados   do aluno exibidos corretamente. | Parcialmente Sim | Busca do aluno realizada com sucesso se o nome completo for escrito ao escrever somente o primeiro nome o sistema não encontra.
-C2 | Fluxo   Alternativo: Aluno não encontrado | Buscar por um aluno inexistente no sistema, fornecendo dados corretos (ex.: nome ou   número de filiado). | Mensagem   de "Aluno não encontrado" exibida. | NÃO | -
+C2 | Fluxo   Alternativo: Aluno não encontrado | Buscar por um aluno inexistente no sistema, fornecendo dados corretos (ex.: nome ou   número de filiado). | Mensagem   de "Aluno não encontrado" exibida. | NÃO | Nenhuma mensagem é retornada ao faze consulta de aluno inexistente
 
 
 
