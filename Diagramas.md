@@ -12,4 +12,4 @@
 ![Diagrama de Modelo de Dominio](https://github.com/lucasgp147/Sistema-de-Judocas/blob/change/wiki/docs/modelo_de_dominio.png)
 
 # Diagrama de Colaborações
-![Diagrama de Colaboração]()
+![Diagrama de Colaboração](https://github.com/lucasgp147/Sistema-de-Judocas/blob/master/docs/Diagrama%20de%20Colabora%C3%A7%C3%B5es.png)
