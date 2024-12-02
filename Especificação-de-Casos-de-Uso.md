@@ -3,7 +3,7 @@
 Descrição:
 Registra dados do aluno no sistema.
 
-![Adição de aluno](docs/useCase/Caso_de_Uso_01.png)
+![Adição de aluno](https://github.com/lucasgp147/Sistema-de-Judocas/blob/change/wiki/docs/useCase/Caso_de_Uso_04.png)
 
 ---
 
