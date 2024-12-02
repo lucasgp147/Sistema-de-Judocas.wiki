@@ -171,12 +171,18 @@ Professor   não encontrado | Não | Busca falha | "Nenhum professor   encontrad
 
 Prints para o C1 Buscar Professor Ao buscar pelo Registro FPIJ a busca não encontra mesmo o registro estando correto e cadastrado já ao buscar pelo nome abreviado acontece a mesma coisa de busca por aluno não encontra, só encontra ao buscar pelo nome completamente preenchido.
 print 1 ao abrir a busca de professores
+
 ![image](https://github.com/user-attachments/assets/7d450d76-c37a-4f03-82d6-5a9c274eb4dc)
+
 print 2 ao buscar pelo registro do professor
 ![image](https://github.com/user-attachments/assets/fdf56999-95e9-4990-a16f-45c1ac91f158)
+
 print 3 ao buscar pelo nome escrito somente uma parte
 ![image](https://github.com/user-attachments/assets/4653a604-205b-450b-a0db-8d3229240887)
+
 print 4 ao buscar pelo nome completo retorna com sucesso
+![image](https://github.com/user-attachments/assets/18e52905-d975-4557-9656-28d0a2c00bff)
+
 
 Prints para o C2 Buscar Professor Ao buscar um professor inexistente no sistema nenhum aviso é dado pelo sistema apenas é atualizada para uma tabela vazia que nem na "BUSCAR ALUNO"
 ![image](https://github.com/user-attachments/assets/12712e8b-0d2f-4890-a124-dbc38f4d7b47)
