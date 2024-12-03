@@ -1,4 +1,4 @@
-# Coverage Total do projeto:
+# Coverage Total do projeto
 ![image](https://github.com/lucasgp147/Sistema-de-Judocas/blob/bb1c032c675ca973b4838658dfa9947a9c998214/docs/coverage/coverage_total.png)
 
 # Coverage da Pasta Model
